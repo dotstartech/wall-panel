@@ -1209,7 +1209,7 @@
         "uuid": "2ade45ab-4dd8-49f8-83c6-d4bf780bc751"
       }
     ],
-    "used_designators": "",
+    "used_designators": "TP23,JP2,#PWR32,#PWR50-52",
     "variants": []
   },
   "sheets": [

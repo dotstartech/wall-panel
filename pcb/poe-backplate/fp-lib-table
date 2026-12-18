@@ -9,4 +9,5 @@
 	(lib (name "AG5405") (type "KiCad") (uri "/Users/brushknight/dev/brushknight/nfc-terminal/pcb/libraries/AG5405/AG5405.pretty") (options "") (descr ""))
 	(lib (name "RCLAMP0524PATCT") (type "KiCad") (uri "/Users/brushknight/dev/brushknight/wall-panel/pcb/libraries/RCLAMP0524PATCT/RCLAMP0524PATCT.pretty") (options "") (descr ""))
 	(lib (name "218-2LPSTRF") (type "KiCad") (uri "/Users/brushknight/dev/brushknight/wall-panel/pcb/libraries/218-2LPSTRF/218-2LPSTRF.pretty") (options "") (descr ""))
+	(lib (name "ABM8G-25.000MHZ-18-D2Y-T") (type "KiCad") (uri "/Users/brushknight/dev/brushknight/wall-panel/pcb/libraries/ABM8G-25.000MHZ-18-D2Y-T/ABM8G-25.000MHZ-18-D2Y-T.pretty") (options "") (descr ""))
 )

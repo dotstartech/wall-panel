@@ -13436,7 +13436,7 @@
 	)
 	(hierarchical_label "USBD_POGO_N"
 		(shape bidirectional)
-		(at 321.31 184.15 180)
+		(at 321.31 186.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14052,7 +14052,7 @@
 	)
 	(hierarchical_label "USBD_POGO_P"
 		(shape bidirectional)
-		(at 321.31 186.69 180)
+		(at 321.31 184.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)

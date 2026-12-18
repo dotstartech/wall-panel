@@ -4,4 +4,7 @@
 	(lib (name "Adafruit_SPH0645LM4H") (type "KiCad") (uri "${KIPRJMOD}/../libraries/Adafruit_SPH0645LM4H/Adafruit_SPH0645LM4H.pretty") (options "") (descr ""))
 	(lib (name "PN7160A1HN_C100E") (type "KiCad") (uri "/Users/brushknight/dev/brushknight/wall-panel/pcb/libraries/PN7160A1HN_C100E/PN7160A1HN_C100E.pretty") (options "") (descr ""))
 	(lib (name "brushknight") (type "KiCad") (uri "/Users/brushknight/dev/brushknight/devboards/pcb/lib/brushknight/brushknight.pretty") (options "") (descr ""))
+	(lib (name "MSM261DGT003") (type "KiCad") (uri "/Users/brushknight/dev/brushknight/wall-panel/pcb/libraries/MSM261DGT003/MSM261DGT003.pretty") (options "") (descr ""))
+	(lib (name "ADAU7002ACBZ-R7") (type "KiCad") (uri "/Users/brushknight/dev/brushknight/wall-panel/pcb/libraries/ADAU7002ACBZ-R7/ADAU7002ACBZ-R7.pretty") (options "") (descr ""))
+	(lib (name "TS-1087SZ-AR005526") (type "KiCad") (uri "/Users/brushknight/dev/brushknight/wall-panel/pcb/libraries/TS-1087SZ-AR005526/TS-1087SZ-AR005526.pretty") (options "") (descr ""))
 )
